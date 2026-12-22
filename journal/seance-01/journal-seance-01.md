@@ -32,15 +32,15 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 **2. Journal des étapes**  
 Une ligne par étape, remplie pendant le travail.  
   
-|           |            |                                         |                                                                       |                                                                             |     |
-| --------- | ---------- | --------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- |
-| **Heure** | **Partie** | **Actions réalisées**                   | **Difficulté rencontrée**                                             | **Solution trouvée**                                                        |     |
-| 10:10     | 1          | remplissage sections vide de liste.html | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main |     |
-|           | 2          |                                         |                                                                       |                                                                             |     |
-|           | 3          |                                         |                                                                       |                                                                             |     |
-|           | 4          |                                         |                                                                       |                                                                             |     |
-|           | 5          |                                         |                                                                       |                                                                             |     |
-|           | 6          |                                         |                                                                       |                                                                             |     |
+|           |            |                                                                                       |                                                                       |                                                                             |     |
+| --------- | ---------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- |
+| **Heure** | **Partie** | **Actions réalisées**                                                                 | **Difficulté rencontrée**                                             | **Solution trouvée**                                                        |     |
+| 10:10     | 1          | remplissage sections vide de liste.html                                               | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main |     |
+| 11:00     | 2          | remplissage sections vide de formulaire.html<br> test: format email+validation native |                                                                       |                                                                             |     |
+|           | 3          |                                                                                       |                                                                       |                                                                             |     |
+|           | 4          |                                                                                       |                                                                       |                                                                             |     |
+|           | 5          |                                                                                       |                                                                       |                                                                             |     |
+|           | 6          |                                                                                       |                                                                       |                                                                             |     |
   
    
 **Questions posées par le TP**  
@@ -48,7 +48,8 @@ Une ligne par étape, remplie pendant le travail.
 *Réponse :* meta viewport indique au navigateur mobile d'utiliser la largeur réelle de l'écran. Sans cette balise, le téléphone affiche la page comme sur un ordinateur, puis la réduit : tout devient minuscule.
 On sépare thead et tbody pour bien distinguer la partie entête du tableau et la partie corps du tableau (données).
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**  
-*Réponse :*  
+*Réponse :*  id sert d'identifiant unique de l'element dans la page, name sert a obtenir la valeur "value" sous forme nom=>valeur.
+Name est utilisé par PHP.
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**  
 *Réponse :*  
   
