@@ -1,15 +1,15 @@
 **Journal de la séance 1 : HTML, CSS et Bootstrap**  
   
-|  |  |  
-| - | - |  
-|   |    |  
-| **Numéro ETU** |  3144 |  
-| **Nom et prénom** |  RAKOTOARILOLONA Hasiniaina |  
-| **Date** |  22/12/2026 |  
-| **Durée réelle** |    |  
-| **Dépôt public** |  https://github.com/Rakotoarilolona/m1-pret-materiel |  
-| **Chemin de ce journal** |  `journal/seance-01/journal-seance-01.md` |  
-| **Dernier commit** |    |  
+|                          |                                                     |     |
+| ------------------------ | --------------------------------------------------- | --- |
+|                          |                                                     |     |
+| **Numéro ETU**           | 3144                                                |     |
+| **Nom et prénom**        | RAKOTOARILOLONA Hasiniaina                          |     |
+| **Date**                 | 22/12/2026                                          |     |
+| **Durée réelle**         |                                                     |     |
+| **Dépôt public**         | https://github.com/Rakotoarilolona/m1-pret-materiel |     |
+| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`            |     |
+| **Dernier commit**       |                                                     |     |
   
    
   
@@ -32,20 +32,21 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 **2. Journal des étapes**  
 Une ligne par étape, remplie pendant le travail.  
   
-|  |  |  |  |  |  
-| - | - | - | - | - |  
-| **Heure** |  **Partie** |  **Actions réalisées** |  **Difficulté rencontrée** |  **Solution trouvée** |  
-|   |  1 |    |    |    |  
-|   |  2 |    |    |    |  
-|   |  3 |    |    |    |  
-|   |  4 |    |    |    |  
-|   |  5 |    |    |    |  
-|   |  6 |    |    |    |  
+|           |            |                                            |                           |                       |     |
+| --------- | ---------- | ------------------------------------------ | ------------------------- | --------------------- | --- |
+| **Heure** | **Partie** | **Actions réalisées**                      | **Difficulté rencontrée** | **Solution trouvée**  |     |
+|           | 1          | remplissage sections+reponse aux questions | definition meta viewport  | lecture documentation |     |
+|           | 2          |                                            |                           |                       |     |
+|           | 3          |                                            |                           |                       |     |
+|           | 4          |                                            |                           |                       |     |
+|           | 5          |                                            |                           |                       |     |
+|           | 6          |                                            |                           |                       |     |
   
    
 **Questions posées par le TP**  
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**  
-*Réponse :*  
+*Réponse :*  meta viewport indique au navigateur mobile comment dimensionner la page.
+On sépare thead et tbody pour bien distinguer la partie entête du tableau et la partie corps du tableau (données).
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**  
 *Réponse :*  
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**  
