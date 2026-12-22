@@ -3,10 +3,10 @@
 |                          |                                                     |     |
 | ------------------------ | --------------------------------------------------- | --- |
 |                          |                                                     |     |
-| **Numéro ETU**           | 3144                                                |     |
+| **Numéro ETU**           | ETU003144                                           |     |
 | **Nom et prénom**        | RAKOTOARILOLONA Hasiniaina                          |     |
 | **Date**                 | 22/12/2026                                          |     |
-| **Durée réelle**         |                                                     |     |
+| **Durée réelle**         |                                                     |     |
 | **Dépôt public**         | https://github.com/Rakotoarilolona/m1-pret-materiel |     |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`            |     |
 | **Dernier commit**       |                                                     |     |
@@ -32,20 +32,20 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 **2. Journal des étapes**  
 Une ligne par étape, remplie pendant le travail.  
   
-|           |            |                                            |                           |                       |     |
-| --------- | ---------- | ------------------------------------------ | ------------------------- | --------------------- | --- |
-| **Heure** | **Partie** | **Actions réalisées**                      | **Difficulté rencontrée** | **Solution trouvée**  |     |
-|           | 1          | remplissage sections+reponse aux questions | definition meta viewport  | lecture documentation |     |
-|           | 2          |                                            |                           |                       |     |
-|           | 3          |                                            |                           |                       |     |
-|           | 4          |                                            |                           |                       |     |
-|           | 5          |                                            |                           |                       |     |
-|           | 6          |                                            |                           |                       |     |
+|           |            |                                         |                                                                       |                                                                             |     |
+| --------- | ---------- | --------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- |
+| **Heure** | **Partie** | **Actions réalisées**                   | **Difficulté rencontrée**                                             | **Solution trouvée**                                                        |     |
+| 10:10     | 1          | remplissage sections vide de liste.html | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main |     |
+|           | 2          |                                         |                                                                       |                                                                             |     |
+|           | 3          |                                         |                                                                       |                                                                             |     |
+|           | 4          |                                         |                                                                       |                                                                             |     |
+|           | 5          |                                         |                                                                       |                                                                             |     |
+|           | 6          |                                         |                                                                       |                                                                             |     |
   
    
 **Questions posées par le TP**  
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**  
-*Réponse :*  meta viewport indique au navigateur mobile comment dimensionner la page.
+*Réponse :* meta viewport indique au navigateur mobile d'utiliser la largeur réelle de l'écran. Sans cette balise, le téléphone affiche la page comme sur un ordinateur, puis la réduit : tout devient minuscule.
 On sépare thead et tbody pour bien distinguer la partie entête du tableau et la partie corps du tableau (données).
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**  
 *Réponse :*  
@@ -56,13 +56,13 @@ On sépare thead et tbody pour bien distinguer la partie entête du tableau et l
 **3. Journal IA**  
 Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » et passez à la section suivante.  
 **Échange n° 1**  
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Partie / niveau** :  Partie 1, niveau 
+- **Essai seul avant le prompt** (durée, résultat) :  20min, tout est ok mais utilisation de div sur les sections principales de la page liste.html
+- **Prompt envoyé** :  doit on utiliser les div pour les elements principales de la page html, est ce la meilleure pratique?
+- **Réponse retenue** (résumé) :  non, on utilise header, footer, nav, section ou encore main
 - **Réponse rejetée ou modifiée**, avec la raison :  
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
-- **Apprentissage** (une phrase, avec vos mots) :  
+- **Apprentissage** (une phrase, avec vos mots) :  on n'utilise pas div partout où l'on ne sait pas quoi mettre
 **Échange n° 2**  
 - **Partie / niveau** :  
 - **Essai seul avant le prompt** :  
