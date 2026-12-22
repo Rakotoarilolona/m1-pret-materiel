@@ -32,15 +32,15 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 **2. Journal des étapes**  
 Une ligne par étape, remplie pendant le travail.  
   
-|           |            |                                                                                       |                                                                       |                                                                             |     |
-| --------- | ---------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------- | --- |
-| **Heure** | **Partie** | **Actions réalisées**                                                                 | **Difficulté rencontrée**                                             | **Solution trouvée**                                                        |     |
-| 10:10     | 1          | remplissage sections vide de liste.html                                               | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main |     |
-| 11:00     | 2          | remplissage sections vide de formulaire.html<br> test: format email+validation native |                                                                       |                                                                             |     |
-|           | 3          |                                                                                       |                                                                       |                                                                             |     |
-|           | 4          |                                                                                       |                                                                       |                                                                             |     |
-|           | 5          |                                                                                       |                                                                       |                                                                             |     |
-|           | 6          |                                                                                       |                                                                       |                                                                             |     |
+|           |            |                                                                                       |                                                                       |                                                                                       |     |
+| --------- | ---------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --- |
+| **Heure** | **Partie** | **Actions réalisées**                                                                 | **Difficulté rencontrée**                                             | **Solution trouvée**                                                                  |     |
+| 10:10     | 1          | remplissage sections vide de liste.html                                               | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main           |     |
+| 11:00     | 2          | remplissage sections vide de formulaire.html<br> test: format email+validation native |                                                                       |                                                                                       |     |
+| 14:10     | 3          | mise en place bootstrap selon le cahier de charge                                     | mise en place de nav navbar                                           | utilisation des classes:<br>navbar navbar-expand-lg, navbar-brand, nav-item, nav-link |     |
+|           | 4          |                                                                                       |                                                                       |                                                                                       |     |
+|           | 5          |                                                                                       |                                                                       |                                                                                       |     |
+|           | 6          |                                                                                       |                                                                       |                                                                                       |     |
   
    
 **Questions posées par le TP**  
@@ -65,8 +65,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
 - **Apprentissage** (une phrase, avec vos mots) :  on n'utilise pas div partout où l'on ne sait pas quoi mettre
 **Échange n° 2**  
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
+- **Partie / niveau** :  Partie 3,niveau
+- **Essai seul avant le prompt** :  30min, navbar difficile à mettre en place
+- **Prompt envoyé** :  explique la hierarchie des classes bootstrap navbar et nav
+- **Réponse retenue** :  utilisation de navbar, nav-item, nav-link, navbar-brand
+- **Réponse rejetée ou modifiée** :  code proposé (trop complexe et presente des classes inutiles pour le moment)
+- **Vérification effectuée** :  
+- **Apprentissage** :  les classes bootstrap respectent une hierarchie precise, une classe peut comporter plusieurs caracteristiques en séparant ces derniers par " "
+**Échange n° 2**  
+- **Partie / niveau** :  Partie 3,niveau
+- **Essai seul avant le prompt** :  30min, 
 - **Prompt envoyé** :  
 - **Réponse retenue** :  
 - **Réponse rejetée ou modifiée** :  
