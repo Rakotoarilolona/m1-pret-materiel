@@ -38,7 +38,7 @@ Une ligne par étape, remplie pendant le travail.
 | 10:10     | 1          | remplissage sections vide de liste.html                                               | utilisation de balise div pour séparer les grandes parties de la page | remplacer div par des balises specifiques: header, nav, section,footer,main           |     |
 | 11:00     | 2          | remplissage sections vide de formulaire.html<br> test: format email+validation native |                                                                       |                                                                                       |     |
 | 14:10     | 3          | mise en place bootstrap selon le cahier de charge                                     | mise en place de nav navbar                                           | utilisation des classes:<br>navbar navbar-expand-lg, navbar-brand, nav-item, nav-link |     |
-|           | 4          |                                                                                       |                                                                       |                                                                                       |     |
+| 15:00     | 4          |  test responsivité                                                                    |                                                                       |                                                                                       |     |
 |           | 5          |                                                                                       |                                                                       |                                                                                       |     |
 |           | 6          |                                                                                       |                                                                       |                                                                                       |     |
   
@@ -113,29 +113,42 @@ Pour le défi C (Tailwind), complétez la comparaison :
 ---  
 **6. Auto-évaluation finale (sans IA, de mémoire)**  
 **1. Quatre balises sémantiques de structure et leur rôle**  
+head: tete de page
+footer: pied de page
+tbody: distinguer le corps d'une table
+thead: distinguer l'entete d'une table
+
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**  
+
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**  
+
 **4. Différence entre `container` et `container-fluid`**  
+container-fluid prend toute la largeur disponible
+
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**  
+position de la ligne d'integration du css ou bootstrap dans head
+
 **6. Intérêt et coût d'un framework CSS**  
+interet: eviter la mise en place de lignes de code css trop longues
+cout: performance et dependance à une connexion internet si framework obtenu en ligne
   
 ---  
 **7. Bilan**  
-- **Une notion maintenant claire** :  
-- **Une notion encore floue** :  
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  
-- **Part du travail assistée par l'IA** (estimation en %) :  
+- **Une notion maintenant claire** :  hierarchie et gestion des balises html, mise en place bootstrap
+- **Une notion encore floue** :  certaines classes bootstrap
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  formulaire.html, ligne 19
+- **Part du travail assistée par l'IA** (estimation en %) :  10%
 - **Question à poser en début de séance 2** :  
 **Niveau perçu après la séance**  
   
-|  |  |  |  |  |  
-| - | - | - | - | - |  
-| **Compétence** |  **1** |  **2** |  **3** |  **4** |  
-| Structure d'une page HTML |  ☐ |  ☐ |  ☐ |  ☐ |  
-| Formulaire HTML |  ☐ |  ☐ |  ☐ |  ☐ |  
-| CSS (sélecteurs, boîte, priorité) |  ☐ |  ☐ |  ☐ |  ☐ |  
-| Grille Bootstrap |  ☐ |  ☐ |  ☐ |  ☐ |  
-| Tests responsive |  ☐ |  ☐ |  ☐ |  ☐ |  
+|                                   |       |       |       |       |     |
+| --------------------------------- | ----- | ----- | ----- | ----- | --- |
+| **Compétence**                    | **1** | **2** | **3** | **4** |     |
+| Structure d'une page HTML         | ☐     | ☐     | ☐     | x     |     |
+| Formulaire HTML                   | ☐     | ☐     | ☐     | x     |     |
+| CSS (sélecteurs, boîte, priorité) | ☐     | x     | ☐     | ☐     |     |
+| Grille Bootstrap                  | ☐     | ☐     | x     | ☐     |     |
+| Tests responsive                  | ☐     | ☐     | x     | ☐     |     |
   
    
   
